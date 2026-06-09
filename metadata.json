@@ -1,0 +1,8 @@
+{
+  "name": "桌遊達人安哥 每日新聞",
+  "description": "Board game news aggregator featuring commentary by Master Uncle On, fetched from Dicebreaker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
